@@ -6,7 +6,7 @@ For the TM-D710/RC-D710 i think i have all the commands even if not all of them 
 For the TM-D710G i think the only change are the GPS commands that are just like the TH-D72
 
 A bit of history:
-When i first discovered the commands in 2008? some tough it was just a few commands if any at all.
+When i first discovered the commands in 2008? some thought it was just a few commands if any at all.
 I tried manually by using known commands from the TH-D7/TM-D700/TS-2000 and i got a hit.
 Then i used a hex editor on the firmware software and MCP and found a few others.
 
